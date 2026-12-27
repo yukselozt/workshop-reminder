@@ -1,0 +1,19 @@
+{
+  "cli": {
+    "version": ">=28.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appName": "Tamirci Hatırlatma",
+        "language": "tr"
+      }
+    }
+  }
+}
