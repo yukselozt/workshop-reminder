@@ -42,7 +42,7 @@
       [
         "expo-calendar",
         {
-          "calendarPermission": false,
+          "calendarPermission": "Hatırlatmalar yalnızca Anımsatıcılar uygulamasına eklenir, takvim etkinliklerin okunmaz.",
           "remindersPermission": "Zamanı gelen müşterileri Anımsatıcılar'a alarmlı eklemek için izin gerekiyor."
         }
       ],
@@ -51,6 +51,12 @@
       "@react-native-community/datetimepicker",
       "expo-font"
     ],
-    "scheme": "workshop-reminder"
+    "scheme": "workshop-reminder",
+    "extra": {
+      "eas": {
+        "projectId": "a27cbb36-49b1-412a-80dc-52c37a50c134"
+      }
+    },
+    "owner": "ykslztrk"
   }
 }
